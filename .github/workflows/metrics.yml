@@ -25,6 +25,18 @@ jobs:
           plugin_isocalendar_duration: half-year
           filename: isocalendar.svg
           config_timezone: Europe/Athens
+          extras_css: |
+            :root { background: #0D0D1A !important; border-radius: 12px; }
+            svg { color: #B4B4CC !important; }
+            h2, h3 { color: #00F5FF !important; }
+            .field svg { fill: #BF00FF !important; }
+            h2.field svg { fill: currentColor !important; }
+            .field.language.details small { color: #8B8BA7 !important; }
+            path[fill="#ebedf0"] { fill: #26263F !important; }
+            path[fill="#9be9a8"] { fill: #5A2A8C !important; }
+            path[fill="#40c463"] { fill: #BF00FF !important; }
+            path[fill="#30a14e"] { fill: #FF2D78 !important; }
+            path[fill="#216e39"] { fill: #00F5FF !important; }
 
       - name: Languages breakdown
         uses: lowlighter/metrics@latest
@@ -38,4 +50,16 @@ jobs:
           plugin_languages_limit: 8
           filename: languages.svg
           config_timezone: Europe/Athens
+          extras_css: |
+            :root { background: #0D0D1A !important; border-radius: 12px; }
+            svg { color: #B4B4CC !important; }
+            h2, h3 { color: #00F5FF !important; }
+            .field svg { fill: #BF00FF !important; }
+            h2.field svg { fill: currentColor !important; }
+            .field.language.details small { color: #8B8BA7 !important; }
+            path[fill="#ebedf0"] { fill: #26263F !important; }
+            path[fill="#9be9a8"] { fill: #5A2A8C !important; }
+            path[fill="#40c463"] { fill: #BF00FF !important; }
+            path[fill="#30a14e"] { fill: #FF2D78 !important; }
+            path[fill="#216e39"] { fill: #00F5FF !important; }
 
